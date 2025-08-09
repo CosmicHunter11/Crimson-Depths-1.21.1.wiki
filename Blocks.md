@@ -16,6 +16,7 @@ Regular blocks will be listed below with a brief description and their crafting 
 - **Crimsonite Roots** - Serves no purpose other than decoration. Unobtainable as of now.
 - **Crimsonite Logs** - Serves no purpose other than decoration. Unobtainable as of now.
 - **Crimsonite Wood** - Serves no purpose other than decoration. Unobtainable as of now.
+- **Crimsonite Sapling** - Can be used to grow Crimsonite Trees. Unobtainable as of now.
 
 ## Crimsonite Bulb
 <img width="248" height="124" alt="2025-08-09_21 19 15" src="https://github.com/user-attachments/assets/78b5f8a0-14fa-4076-a11f-8e1293095cdf" />
