@@ -22,3 +22,45 @@ The mod's signature weapon, has the same stats as a netherite axe is classified 
 **Enchantments:**
 - **Eternal Flame**: _Ignites mobs for a considerably long time upon first hit, after which each hit applies darkness_
 - **Crimson Charge**: _Attacking consecutively will charge up CRIMSON damage, applying debuffs to your target based on the amount of consecutive hits, up to 3 hits_
+
+**Pierce Their Hearts.**
+
+## Crimsonite Parasoul
+<img width="248" height="124" alt="2025-08-09_21 18 45" src="https://github.com/user-attachments/assets/22b41b55-011f-4bb0-be3e-49b5e7e77686" />
+
+A great mobility tool, acts as a mini-riptide tool which doesn't require water, and has a very short windup of only 3 ticks (or 0.15 seconds). Deals 4 damage to an entity if it is hit during riptide
+
+**Enchantments:**
+- **Burst**: _Dash significantly further, with the cost a longer windup (0.5 seconds) and cooldown (Twice as long)_
+- **Breezing**: _Removes dashing completely, instead replacing it with a controllable glide which propels you forward_
+
+## Crimsonite Launcher
+<img width="248" height="124" alt="2025-08-09_21 18 48" src="https://github.com/user-attachments/assets/0d1ca857-6b43-45f6-bb95-ebd8c92031c3" />
+
+Useful both in and outside of combat, is charged then released costing health to fire, causing a non-environment damaging explosion heavily knocking back entities, with the health cost and explosion strength being determined by how long the launcher was charged for.
+
+The Launcher also acts as a multitool, being able to mine the same set of blocks as a shovel, can also be enchanted accordingly
+
+**10 Ticks / 0.5 Seconds**
+- Explosion Knockback Multiplier = x1.25
+- Explosion Radius = 3
+- Damage Cost = 1 Block
+
+**20 Ticks / 1 Second**
+- Explosion Knockback Multiplier = x2.5
+- Explosion Radius = 4 Blocks
+- Damage Cost = 2
+
+**40 Ticks / 2 Seconds**
+- Explosion Knockback Multiplier = x3.5
+- Explosion Radius = 5 Blocks
+- Damage Cost = 4
+
+**100 Ticks / 5 Seconds**
+- Explosion Knockback Multiplier = x5.5
+- Explosion Radius = 6 Blocks
+- Damage Cost = 6.5
+
+(Explosion Damage = Health Cost x 4.25)
+
+**Give em Hell.**
