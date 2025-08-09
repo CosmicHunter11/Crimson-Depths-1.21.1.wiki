@@ -30,7 +30,7 @@ _Unobtainable as of now._
 ## Fraudulent Plushie
 <img width="248" height="124" alt="2025-08-09_21 19 19" src="https://github.com/user-attachments/assets/8a2fa93d-d39d-4778-a8b0-5dd2f897dbc0" />
 
-A silly plushi boi :> . Plays a squeak sound when interacted with. <p>
+_A silly plushi boi_ :> . Plays a squeak sound when interacted with. <p>
 This sound will also play when the plushie is powered by redstone. If the plushie is powered by a source which is directly underneath it, it will rotate one clockwise.
 
 https://github.com/user-attachments/assets/0cc4451a-53e5-4b93-8153-8f804fa22c70
