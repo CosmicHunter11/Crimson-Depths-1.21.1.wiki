@@ -1,6 +1,6 @@
 # Added Blocks
 Crimson Depths adds many blocks to the game both functional and decorative. This is a detailed list of all regular/functional blocks. <p>
-regular blocks will be listed below with a brief description and their crafting recipes, whilst more complicated ones will have their own dedicated pages
+Regular blocks will be listed below with a brief description and their crafting recipes, whilst more complicated ones will have their own dedicated pages
 
 ## Decorative Blocks / Non Functional Blocks
 - **Cobbled Crimsonite** - Used for multiple crafting recipes and serves as the base block for other decorational blocks <p>
