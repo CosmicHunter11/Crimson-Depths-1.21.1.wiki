@@ -64,3 +64,9 @@ The Launcher also acts as a multitool, being able to mine the same set of blocks
 (Explosion Damage = Health Cost x 4.25)
 
 **Give em Hell.**
+
+## Crimsonite Armor
+Acts the same as netherite, obtained by using Crimsonite Ingots instead of Netherite Ingots when crafting netherite armor in a smithing table.
+Wearing a full set also has a passive, heavily reducing the maximum amount of time you can be on fire / have frostbite.
+
+Each piece worn also decreases the cooldown for the Crimsonite Longsword's summoning ability
