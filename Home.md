@@ -3,3 +3,5 @@
 
 This is the official wiki for Crimson Depths (Version 1.21.1)
 Here you can visit all the features added in the mod, view special interactions, stats and everything else about the mod
+
+Start by navigating to a page to view its contents
