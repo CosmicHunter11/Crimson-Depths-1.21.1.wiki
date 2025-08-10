@@ -17,7 +17,7 @@ obtained by right clicking a lava cauldron with Netherite Scraps. Heated Netheri
 
 The mod's signature weapon, has the same stats as a netherite axe is classified as a sword (has sweeping, doesn't disable shields). Also has custom visuals and sounds when hitting an entity <p>
 **Heavy Crits** - The longsword has a passive ability: heavy crits/criticals, when hitting an entity as you are falling, the damage can either be increased by 20% or 40%, and if combined with the regular crit's 50% extra damage, you can deal almost twice as much damage from falling. You can tell if you have successfully landed a heavy crit if you hear a sound que play <p>
-**Crimslin Summon** - The longsword's active ability, when right clicking with the longsword, you will summon a crimslin minion to help you in fights, who are also automatically aggressive towards hostile mobs. Although having a long cooldown for the summon by default, this duration can be decreased heavily for each piece of crimsonite armor that is equipped
+**Crimslin Summon** - The longsword's active ability, when right clicking with the longsword, you will summon a crimslin minion to help you in fights, who are also automatically aggressive towards hostile mobs. Although having a long cooldown for the summon by default, this duration can be decreased heavily for each piece of crimsonite armor that is equipped. This feature can be toggled on/off by right clicking the item in your inventory **when in survival mode**
 
 **Enchantments:**
 - **Eternal Flame**: _Ignites mobs for a considerably long time upon first hit, after which each hit applies darkness_
@@ -28,7 +28,9 @@ The mod's signature weapon, has the same stats as a netherite axe is classified 
 ## Crimsonite Parasoul
 <img width="248" height="124" alt="2025-08-09_21 18 45" src="https://github.com/user-attachments/assets/22b41b55-011f-4bb0-be3e-49b5e7e77686" />
 
-A great mobility tool, acts as a mini-riptide tool which doesn't require water, and has a very short windup of only 3 ticks (or 0.15 seconds). Deals 4 damage to an entity if it is hit during riptide
+A great mobility tool, acts as a mini-riptide tool which doesn't require water, and has a very short windup of only 3 ticks (or 0.15 seconds). Deals 4 damage to an entity if it is hit during riptide\
+
+When held, the parasoul grants a passive slow falling effect. This effect is automatically disabled when a player is holding a Sword/Weapon in their mainhand.
 
 **Enchantments:**
 - **Burst**: _Dash significantly further, with the cost a longer windup (0.5 seconds) and cooldown (Twice as long)_
